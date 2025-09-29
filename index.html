@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Резюме — Данил Турасов</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root{
+        --bg:#0f1724; --card:#0b1220; --accent1:#7c3aed; --accent2:#06b6d4; --muted: #94a3b8; --glass: rgba(255,255,255,0.04);
+      }
+      *{box-sizing:border-box}
+      html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#e6eef8;background:linear-gradient(180deg,#041025 0%, #081229 60%);-webkit-font-smoothing:antialiased}
+
+      .container{max-width:1000px;margin:40px auto;padding:28px}
+      .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:16px;padding:24px;display:grid;grid-template-columns: 320px 1fr;gap:24px;box-shadow: 0 10px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+
+      /* Left column */
+      .profile{display:flex;flex-direction:column;align-items:center;text-align:center;padding:18px}
+      .avatar{width:220px;height:220px;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;position:relative}
+      .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+      .badge{position:absolute;8px;right:8px;bottom:8px;padding:6px 10px;border-radius:999px;background:rgba(0,0,0,0.35);backdrop-filter:blur(6px);font-weight:600;font-size:13px}
+      h1{margin:14px 0 6px;font-size:24px}
+      .title{color:var(--accent2);font-weight:600;margin-bottom:8px}
+      .contact{font-size:14px;color:var(--muted);margin-top:6px}
+
+      .skills{margin-top:18px;width:100%}
+      .skill{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border-radius:10px;background:var(--glass);margin-bottom:10px}
+      .skill .name{font-weight:600}
+      .skill .meter{height:8px;background:rgba(255,255,255,0.06);border-radius:999px;overflow:hidden;width:50%}
+      .meter > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent1),var(--accent2));}
+
+      /* Right column */
+      .main{padding:6px 2px}
+      .section{margin-bottom:18px}
+      .section h3{margin:0 0 8px;color:#cfe9ff}
+      .card-panel{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+
+      .info-row{display:flex;gap:12px;align-items:center}
+      .pill{padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.02);font-size:13px}
+
+      .projects .project{display:flex;justify-content:space-between;align-items:center;padding:10px;border-radius:8px;margin-bottom:10px}
+      .project .meta{max-width:75%}
+      .project .meta h4{margin:0 0 6px;font-size:15px}
+      .project .meta p{margin:0;color:var(--muted);font-size:13px}
+
+      .cta{display:flex;gap:12px;margin-top:12px}
+      .btn{padding:10px 14px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+      .btn-primary{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white}
+      .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+      footer{margin-top:14px;text-align:center;color:var(--muted);font-size:13px}
+
+      /* small screens */
+      @media (max-width:880px){
+        .card{grid-template-columns:1fr;}
+        .avatar{width:160px;height:160px}
+      }
+
+      /* subtle animations */
+      .fade-up{opacity:0;transform:translateY(8px);animation:fadeUp 700ms forwards}
+      @keyframes fadeUp{to{opacity:1;transform:none}}
+
+      /* typing for role */
+      .typing{display:inline-block;min-width:180px}
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <!-- LEFT -->
+        <aside class="profile fade-up" style="animation-delay: 100ms">
+          <div class="avatar" id="avatar">
+            <!-- Replace "profile.jpg" with your photo file.  -->
+            <img
+              src="img/profile.jpg"
+              alt="Данило Турасов"
+              id="profilePhoto"
+              onerror="this.style.opacity=0.8;this.alt='Фото';"
+            />
+            <div class="badge">JS Developer</div>
+          </div>
+          <h1>Данило Турасов</h1>
+          <div class="title">Frontend / JavaScript розробник</div>
+          <div class="contact">
+            ✉️
+            <a
+              href="mailto:danil@gmail.com"
+              style="color: inherit; text-decoration: none"
+              >danil@gmail.com</a
+            >
+          </div>
+
+          <div class="skills" style="width: 100%">
+            <div
+              style="font-size: 13px; color: var(--muted); margin-bottom: 8px"
+            >
+              Навички
+            </div>
+            <div class="skill">
+              <div class="name">JavaScript</div>
+              <div class="meter"><i style="width: 90%"></i></div>
+            </div>
+            <div class="skill">
+              <div class="name">React / Next.js</div>
+              <div class="meter"><i style="width: 80%"></i></div>
+            </div>
+            <div class="skill">
+              <div class="name">HTML &amp; CSS</div>
+              <div class="meter"><i style="width: 95%"></i></div>
+            </div>
+            <div class="skill">
+              <div class="name">Node.js</div>
+              <div class="meter"><i style="width: 68%"></i></div>
+            </div>
+          </div>
+
+          <div style="margin-top: 12px; width: 100%">
+            <button class="btn btn-primary" id="downloadCv">
+              Завантажити CV
+            </button>
+            <button class="btn btn-ghost" id="viewPhoto">
+              Переглянути фото
+            </button>
+          </div>
+        </aside>
+
+        <!-- RIGHT -->
+        <main class="main fade-up" style="animation-delay: 200ms">
+          <section class="section">
+            <h3>Про мене</h3>
+            <div class="card-panel">
+              Я — JavaScript / Frontend розробник з відчуттям дизайну і увагою
+              до деталей. Люблю створювати приємні інтерфейси та оптимізовані
+              клієнтські застосунки. Працюю з React, сучасним JavaScript, маю
+              досвід з Node.js та REST/GraphQL.
+            </div>
+          </section>
+
+          <section class="section info">
+            <h3>Контакт</h3>
+            <div class="card-panel">
+              <div class="info-row">
+                <div class="pill">📧 danil@gmail.com</div>
+                <div class="pill">📍 Україна</div>
+                <div class="pill">📱 +38 (123) 456-78-90</div>
+              </div>
+            </div>
+          </section>
+
+          <section class="section projects">
+            <h3>Проєкти</h3>
+            <div class="card-panel">
+              <div class="project">
+                <div class="meta">
+                  <h4>Інтерактивний Dashboard</h4>
+                  <p>
+                    Реагуючий інтерфейс з графіками, фільтрами та API
+                    інтеграцією.
+                  </p>
+                </div>
+                <div class="pill">React • Recharts</div>
+              </div>
+              <div class="project">
+                <div class="meta">
+                  <h4>SPA для онлайн-портфоліо</h4>
+                  <p>Швидкий лендінг з анімаціями, оптимізований для SEO.</p>
+                </div>
+                <div class="pill">Next.js • Tailwind</div>
+              </div>
+            </div>
+          </section>
+
+          <section class="section">
+            <h3>Досвід</h3>
+            <div class="card-panel">
+              <div style="margin-bottom: 8px">
+                <strong>Frontend Developer</strong> — Компанія XYZ (2022 —
+                тепер)
+              </div>
+              <div style="color: var(--muted); font-size: 14px">
+                Розробка компонентів, оптимізація продуктивності, співпраця з
+                дизайнерами.
+              </div>
+            </div>
+          </section>
+
+          <section class="section">
+            <h3>Освіта</h3>
+            <div class="card-panel">
+              <div>
+                <strong>Бакалавр комп'ютерних наук</strong> — Університет (2019
+                — 2023)
+              </div>
+            </div>
+          </section>
+
+          <div class="cta">
+            <button
+              class="btn btn-primary"
+              onclick="location.href='mailto:danil@gmail.com?subject=Співпраця'"
+            >
+              Написати
+            </button>
+            <button class="btn btn-ghost" id="toggleTheme">Тема</button>
+          </div>
+
+          <footer>© <span id="year"></span> Данило Турасов · Резюме</footer>
+        </main>
+      </div>
+    </div>
+
+    <!-- Photo modal -->
+    <div
+      id="modal"
+      style="
+        position: fixed;
+        inset: 0;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        background: rgba(2, 6, 23, 0.75);
+        z-index: 60;
+      "
+    >
+      <div
+        style="
+          max-width: 90%;
+          max-height: 90%;
+          border-radius: 12px;
+          overflow: hidden;
+          box-shadow: 0 20px 50px rgba(2, 6, 23, 0.7);
+        "
+      >
+        <img
+          id="modalImg"
+          src="img/profile.jpg"
+          alt="Фото"
+          style="display: block; width: 100%; height: auto"
+        />
+      </div>
+    </div>
+
+    <script>
+      // small interactions
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // typing effect for title
+      const roles = [
+        "Frontend / JavaScript розробник",
+        "React / Next.js",
+        "UI-focused dev",
+      ];
+      let ridx = 0;
+      let cidx = 0;
+      let forward = true;
+      const el = document.querySelector(".title");
+      function tick() {
+        const text = roles[ridx];
+        if (forward) {
+          cidx++;
+          if (cidx > text.length) {
+            forward = false;
+            setTimeout(tick, 1000);
+            return;
+          }
+        } else {
+          cidx--;
+          if (cidx < 0) {
+            forward = true;
+            ridx = (ridx + 1) % roles.length;
+            setTimeout(tick, 400);
+            return;
+          }
+        }
+        el.querySelectorAll(".typing").forEach((n) => n.remove());
+        const span = document.createElement("span");
+        span.className = "typing";
+        span.textContent = text.slice(0, cidx);
+        el.appendChild(span);
+        setTimeout(tick, 120 + Math.random() * 80);
+      }
+      // initialize title container
+      const container = document.querySelector(".title");
+      container.innerHTML = "";
+      const init = document.createElement("span");
+      init.textContent = "";
+      container.appendChild(init);
+      tick();
+
+      // download CV action (demonstration): creates a simple text file
+      document.getElementById("downloadCv").addEventListener("click", () => {
+        const content = `Резюме — Данил Турасов\nEmail: danil@gmail.com\nПрофесія: Frontend / JavaScript розробник\n...`;
+        const blob = new Blob([content], { type: "text/plain" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "CV-Danil-Turasov.txt";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+      });
+
+      // photo modal
+      document.getElementById("viewPhoto").addEventListener("click", () => {
+        document.getElementById("modal").style.display = "flex";
+      });
+      document.getElementById("modal").addEventListener("click", () => {
+        document.getElementById("modal").style.display = "none";
+      });
+
+      // theme toggle (simple)
+      document.getElementById("toggleTheme").addEventListener("click", () => {
+        const r = document.documentElement;
+        if (r.style.getPropertyValue("--bg") === "") {
+          r.style.setProperty("--bg", "#e6f0ff");
+          r.style.setProperty("--card", "#ffffff");
+          r.style.setProperty("--accent1", "#6d28d9");
+          r.style.setProperty("--accent2", "#0891b2");
+          r.style.setProperty("--muted", "#475569");
+          document.body.style.background =
+            "linear-gradient(180deg,#f8fafc,#e6f0ff)";
+          document.body.style.color = "#03203a";
+        } else {
+          r.style.removeProperty("--bg");
+          r.style.removeProperty("--card");
+          r.style.removeProperty("--accent1");
+          r.style.removeProperty("--accent2");
+          r.style.removeProperty("--muted");
+          document.body.style.background =
+            "linear-gradient(180deg,#041025,#081229)";
+          document.body.style.color = "";
+        }
+      });
+    </script>
+  </body>
+</html>
